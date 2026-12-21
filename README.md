@@ -19,3 +19,27 @@ It is built using:
   * via: Comma separated list of Intermediate Stops/Stations
 3. Fork this Repo and change City name and Routes API JSON URL
 4. Deploy in Heroku to use Transit App from your Mobile / Tablet / Laptop
+
+## Running it locally
+
+You need the Ruby in `.ruby-version` (4.0) and Node.js 22.18 or newer (24 recommended).
+
+```sh
+bundle install
+npm install        # also builds the browser assets into public/
+bundle exec rackup # http://localhost:9292
+```
+
+The browser code is TypeScript in `src/`, and the styles are SCSS in `styles/`.
+`npm run build` bundles them, with jQuery, Underscore and Bootstrap's CSS, into
+`public/javascripts` and `public/stylesheets`. Those built files aren't committed,
+so run the build before starting the app (and add the Node.js buildpack ahead of
+the Ruby one when deploying to Heroku).
+
+## Tests
+
+```sh
+npm run typecheck  # TypeScript type check
+npm test           # route-finding tests
+bundle exec rake test
+```

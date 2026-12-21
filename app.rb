@@ -1,13 +1,15 @@
-require 'rubygems'
-require 'bundler/setup'
-require 'sinatra'
-require 'sinatra/base'
-require 'sass/plugin/rack'
-require './config'
-require './helper'
+require "bundler/setup"
+require "sinatra/base"
+require "haml"
 
 class Transit < Sinatra::Base
-  get '/' do
+  set :root, __dir__
+
+  configure do
+    enable :sessions
+  end
+
+  get "/" do
     haml :index
   end
 end

@@ -1,10 +1,10 @@
 .content
   .row
-    .span8.title
-      Transit : 
+    .col-md-8.title
+      Transit :
       %span.city
   .row
-    .span4.caption
+    .col-md-4.caption
       Built with
       %a{href: "http://apify.heroku.com/resources/4fe8cd0659adf60001000028", target: '_blank'}
         APIfy.
@@ -15,20 +15,21 @@
       )
   .row
     &nbsp;
+  .row.mb-2
+    .col-2.col-md-1.label_text
+      %label{for: 'from'} From
+    .col-10.col-md-7
+      %input#from.form-control{placeholder: 'Start from here', list: 'stops', autocomplete: 'off'}
+  .row.mb-2
+    .col-2.col-md-1.label_text
+      %label{for: 'to'} To
+    .col-10.col-md-7
+      %input#to.form-control{placeholder: 'Stop here', list: 'stops', autocomplete: 'off'}
+  %datalist#stops
   .row
-    .span1.label_text
-      From
-    .span7
-      %input#from{placeholder: 'Start from here'}
-  .row
-    .span1.label_text
-      To
-    .span7
-      %input#to{placeholder: 'Stop here'}
-  .row
-    .span1
+    .col-2.col-md-1
       &nbsp;
-    .span7
+    .col-10.col-md-7
       %a.btn.btn-primary#find-route{href: '#'}
         Find Route
   .row
@@ -40,4 +41,3 @@
           %th.stop-title
             Stop
       %tbody.contents
-
