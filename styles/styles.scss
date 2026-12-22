@@ -1,11 +1,12 @@
+
 .app-content {
   font-family: Helvetica, sans-serif;
 }
-.title {
+.title{
   padding: 10px;
   font-size: 20px;
 }
-.caption {
+.caption{
   margin-left: 20px;
 }
 .label_text {
@@ -17,11 +18,10 @@
 .route_table {
   margin-left: 30px;
   margin-top: 20px;
-  width: auto;
 }
-.route_table td, .route_table th {
+.route_table td,.route_table th {
   padding: 3px;
 }
-.route_table .route-title {
+.route_table .route-title{
   min-width: 100px;
 }

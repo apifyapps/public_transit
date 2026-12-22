@@ -102,7 +102,7 @@ export function bfsShortestPath(graph: TransitGraph, startStop: string, endStop:
     if (node[1] === endStop) {
       return { path, exceededLimit };
     }
-    const adjRouteStops = (adjacencyGraph[key(node)] ?? []).concat(sameStops[node[1]] ?? []);
+    const adjRouteStops = (adjacencyGraph[key(node)] || []).concat(sameStops[node[1]]);
     for (const adjacent of adjRouteStops) {
       if (!_.contains(explored, adjacent)) {
         explored.push(adjacent);

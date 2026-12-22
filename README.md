@@ -52,8 +52,7 @@ MOCK_ROUTES=1 bundle exec rackup          # or open http://localhost:9292/?mock=
 ROUTES_URL=https://example.org/routes.json bundle exec rackup   # any other source
 ```
 
-`npm run check-sources` reports which live sources still answer. When the
-routes can't be loaded, the page now says so instead of staying empty.
+`npm run check-sources` reports which live sources still answer.
 
 ## Tests
 

@@ -14,25 +14,22 @@
         Github
       )
   .row
-    .col-md-8
-      .alert.alert-warning.routes-error{role: 'alert', style: 'display:none'}
-  .row
     &nbsp;
-  .row.mb-2
-    .col-2.col-md-1.label_text
-      %label{for: 'from'} From
-    .col-10.col-md-7
-      %input#from.form-control{placeholder: 'Start from here', list: 'stops', autocomplete: 'off'}
-  .row.mb-2
-    .col-2.col-md-1.label_text
-      %label{for: 'to'} To
-    .col-10.col-md-7
-      %input#to.form-control{placeholder: 'Stop here', list: 'stops', autocomplete: 'off'}
+  .row
+    .col-md-1.label_text
+      From
+    .col-md-7
+      %input#from.form-control{placeholder: 'Start from here', list: 'stops'}
+  .row
+    .col-md-1.label_text
+      To
+    .col-md-7
+      %input#to.form-control{placeholder: 'Stop here', list: 'stops'}
   %datalist#stops
   .row
-    .col-2.col-md-1
+    .col-md-1
       &nbsp;
-    .col-10.col-md-7
+    .col-md-7
       %a.btn.btn-primary#find-route{href: '#'}
         Find Route
   .row
