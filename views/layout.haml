@@ -1,15 +1,13 @@
+!!! 5
 %html
   %head
+    %meta{charset: 'utf-8'}
+    %meta{name: 'viewport', content: 'width=device-width, initial-scale=1'}
     %title= 'Transit'
-    %script{type: 'text/javascript', src: '/javascripts/jquery.min.js'}
-    %script{type: 'text/javascript', src: '/javascripts/bootstrap.min.js'}
-    %script{type: 'text/javascript', src: '/javascripts/bootstrap-typeahead.js'}
-    %script{type: 'text/javascript', src: '/javascripts/underscore-min.js'}
     %script{type: 'text/javascript', src: '/javascripts/app.js'}
-    %link{rel: 'stylesheet', type: "text/css", href: '/stylesheets/styles.css'}
-    %link{rel: 'stylesheet', type: "text/css", href: '/stylesheets/bootstrap.min.css'}
-    %link{rel: 'stylesheet', type: "text/css", href: '/stylesheets/bootstrap-responsive.min.css'}
-  %body.app-content
+    %link{rel: 'stylesheet', type: 'text/css', href: '/stylesheets/styles.css'}
+    %link{rel: 'stylesheet', type: 'text/css', href: '/stylesheets/bootstrap.min.css'}
+  %body.app-content{data: {routes_url: routes_url}}
     .container-fluid
-      .span8
-        = yield
+      .col-md-8
+        != yield

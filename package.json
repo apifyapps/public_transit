@@ -1,0 +1,28 @@
+{
+  "name": "public_transit",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "prepare": "npm run build",
+    "check-sources": "node scripts/check-sources.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "jquery": "^4.1.0",
+    "underscore": "^1.13.8"
+  },
+  "devDependencies": {
+    "@types/jquery": "^4.0.1",
+    "@types/node": "^26.6.12",
+    "@types/underscore": "^1.13.0",
+    "esbuild": "^0.28.2",
+    "sass": "^2.2.0",
+    "typescript": "^7.1.2"
+  }
+}
