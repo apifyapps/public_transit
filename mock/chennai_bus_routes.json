@@ -1,0 +1,122 @@
+[
+  {
+    "route": "1",
+    "start": "Thiruvottriyur",
+    "end": "Thiruvanmiyur",
+    "via": "Theradi, Tollgate, Kasimedu, Royapuram, Beach Station, Broadway, M.G.R Central, P.OR.R Sons, L.I.C, Royapettah, Mylapore, Mandaveli, Adyar"
+  },
+  {
+    "route": "1C",
+    "start": "Ennore",
+    "end": "Thiruvanmiyur",
+    "via": "Ernavoor, Wimco Nagar, Thiruvottriyur, Theradi, Tollgate, Kasimedu, Royapuram, Beach Station, Broadway, M.G.R Central, P.OR.R Sons, L.I.C, Royapettah, Mylapore, Mandaveli, Adyar"
+  },
+  {
+    "route": "1D",
+    "start": "Ennore",
+    "end": "Thiruvanmiyur",
+    "via": "V.O.C. Nagar, Thalankuppam, Ernavoor Kuppam, Ondikuppam, Kasimedu, Royapuram, Beach Station, High Court, M.G.R Central, P.OR.R Sons, L.I.C, Royapettah, Mylapore, Mandaveli, Adyar"
+  },
+  {
+    "route": "2A",
+    "start": "Anna Square",
+    "end": "Kaviarasu Kannadasan Nagar",
+    "via": "Triplicane, P.OR.R Sons, M.G.R Central, Thirupalli, Basin Bridge, M.K.B Nagar, Sidco"
+  },
+  {
+    "route": "2B",
+    "start": "Kaviarasu Kannadasan Nagar",
+    "end": "Kaviarasu Kannadasan Nagar",
+    "via": "Sidco, M.K.B Nagar, Basin Bridge, Park Town, Anna Square, Triplicane, P.OR.R Sons, M.G.R Central, Thirupalli, Basin Bridge, M.K.B Nagar, Sidco"
+  },
+  {
+    "route": "3",
+    "start": "Thiyagaraya Nagar",
+    "end": "Thiruvanmiyur",
+    "via": "Saidapet, Little Mount, Guindy Race Course, Velachery, Tharamani, S.R.P Tools"
+  },
+  {
+    "route": "4",
+    "start": "Ennore",
+    "end": "Broadway",
+    "via": "V.O.C. Nagar, Thalankuppam, Ernavoor Kuppam, Ondikuppam, Kasimedu, Royapuram, Beach Station"
+  },
+  {
+    "route": "4M",
+    "start": "Minjur",
+    "end": "Broadway",
+    "via": "Nandiambakkam, Athipattu Pudhu Nagar, V.O.C. Nagar, Thalankuppam, Ernavoor Kuppam, Ondikuppam, Kasimedu, Royapuram, Beach Station"
+  },
+  {
+    "route": "5B",
+    "start": "Thiyagaraya Nagar",
+    "end": "Mylapore",
+    "via": "Saidapet, Little Mount, Anna University, Madhya Kailash, Adyar, Mandaveli"
+  },
+  {
+    "route": "5C",
+    "start": "Broadway",
+    "end": "Tharamani",
+    "via": "M.G.R Central, P.OR.R Sons, L.I.C, Royapettah, Music Academy, Alwarpet, Adyar Gate, Kotturpuram, Madhya Kailash, Tidel Park"
+  },
+  {
+    "route": "5E",
+    "start": "Besant Nagar",
+    "end": "Vadapalani",
+    "via": "Adyar, Madhya Kailash, Anna University, Little Mount, Saidapet, Mettupalayam, West Saidapet, Ashok Pillar, Kalaignar Nagar, Nesappakam, Amudam"
+  },
+  {
+    "route": "5G",
+    "start": "Thiyagaraya Nagar",
+    "end": "Kannagi Nagar S.C.B",
+    "via": "Saidapet, Little Mount, Velachery, Tharamani, Kandanchavadi, Perungudi"
+  },
+  {
+    "route": "5S",
+    "start": "Saidapet",
+    "end": "Kannagi Nagar S.C.B",
+    "via": "Little Mount, Velachery, Tharamani, Kandanchavadi, Perungudi"
+  },
+  {
+    "route": "6",
+    "start": "Island Grounds",
+    "end": "Thiruvanmiyur",
+    "via": "Parrys Corner, Secretariat, Marina Beach, Q.M.C, Santhome, Foreshore Estate, Besant Nagar, Indira Nagar"
+  },
+  {
+    "route": "6D",
+    "start": "Tollgate",
+    "end": "Thiruvanmiyur",
+    "via": "Tondiarpet, Royapuram, Beach Station, Secretariat, Marina Beach, Q.M.C, Santhome, Foreshore Estate, Besant Nagar, Indira Nagar"
+  },
+  {
+    "route": "7E",
+    "start": "Broadway",
+    "end": "Ambathur I.E",
+    "via": "M.G.R Central, Periyamedu, Vepery, Purasaivakkam, Kellys, Chinthamani, Roundana, Thirumangalam, Collector Nagar, Vaavin"
+  },
+  {
+    "route": "7F",
+    "start": "Broadway",
+    "end": "Anna Nagar West",
+    "via": "M.G.R Central, Periyamedu, Vepery, Purasaivakkam, Kellys, Chinthamani, Roundana, Thirumangalam"
+  },
+  {
+    "route": "7H",
+    "start": "Broadway",
+    "end": "J.J Nagar East",
+    "via": "M.G.R Central, Periyamedu, Vepery, Purasaivakkam, Kellys, Chinthamani, Roundana, Thirumangalam, Collector Nagar"
+  },
+  {
+    "route": "7K",
+    "start": "Broadway",
+    "end": "Padi Kuppam",
+    "via": "M.G.R Central, Periyamedu, Vepery, Purasaivakkam, Kellys, Chinthamani, Roundana, Thirumangalam"
+  },
+  {
+    "route": "7M",
+    "start": "Broadway",
+    "end": "J.J Nagar West",
+    "via": "M.G.R Central, Periyamedu, Vepery, Purasaivakkam, Kellys, Chinthamani, Roundana, Thirumangalam, Collector Nagar, Vaavin"
+  }
+]

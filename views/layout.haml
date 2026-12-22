@@ -7,7 +7,7 @@
     %link{rel: 'stylesheet', type: 'text/css', href: '/stylesheets/bootstrap.min.css'}
     %link{rel: 'stylesheet', type: 'text/css', href: '/stylesheets/styles.css'}
     %script{type: 'text/javascript', src: '/javascripts/app.js'}
-  %body.app-content
+  %body.app-content{data: {routes_url: routes_url}}
     .container-fluid
       .col-md-8
         != yield

@@ -9,7 +9,8 @@
     "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --test \"src/**/*.test.ts\"",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "check-sources": "node scripts/check-sources.mjs"
   },
   "dependencies": {
     "bootstrap": "^5.3.9",

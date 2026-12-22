@@ -43,3 +43,15 @@ test("trimLeadingTransfers drops route changes at the start stop", () => {
     [["2", "Museum"], ["2", "Market"]],
   );
 });
+
+test("the mock Chennai routes connect stops across routes", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const mock: RawRoute[] = JSON.parse(await readFile(new URL("../mock/chennai_bus_routes.json", import.meta.url), "utf8"));
+  const routes = parseRoutes(mock);
+  assert.equal(routes.length, 20);
+  const graph = buildGraph(routes);
+  const { path } = bfsShortestPath(graph, "Minjur", "Mylapore");
+  assert.ok(path, "expected a route from Minjur to Mylapore");
+  assert.deepEqual(path.at(-1), ["1", "Mylapore"]);
+  assert.ok(path.some(([route]) => route === "4M"));
+});

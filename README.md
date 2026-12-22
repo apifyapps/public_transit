@@ -36,6 +36,25 @@ The browser code is TypeScript in `src/`, and the styles are SCSS in `styles/`.
 so run the build before starting the app (and add the Node.js buildpack ahead of
 the Ruby one when deploying to Heroku).
 
+## Data sources and mock data
+
+The app loads Chennai's routes from the APIfy API at
+`http://apify.heroku.com/api/chennai_bus_routes.json`, which no longer responds
+(APIfy was hosted on Heroku's free tier, which ended in November 2022). APIfy
+scraped Wikipedia's "List of MTC Chennai bus routes", a page title that no
+longer exists; the same table now lives at
+[List of bus routes in Chennai](https://en.wikipedia.org/wiki/List_of_bus_routes_in_Chennai).
+
+To run the app without the live API, use the mock routes in `mock/`:
+
+```sh
+MOCK_ROUTES=1 bundle exec rackup          # or open http://localhost:9292/?mock=1
+ROUTES_URL=https://example.org/routes.json bundle exec rackup   # any other source
+```
+
+`npm run check-sources` reports which live sources still answer. When the
+routes can't be loaded, the page now says so instead of staying empty.
+
 ## Tests
 
 ```sh
